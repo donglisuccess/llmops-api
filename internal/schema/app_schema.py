@@ -17,6 +17,6 @@ class CompletionsReq(FlaskForm):
     question = StringField("question",
             validators=[
                 DataRequired(message="用户问题是必填的"),
-                Length(min=2, max=10, message="请输入字符长度在2到10之间")
+                # Length(min=2, max=10, message="请输入字符长度在2到10之间")
             ]
     )
